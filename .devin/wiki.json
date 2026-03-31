@@ -1,0 +1,8 @@
+{
+  "repo_notes": [
+    {
+      "content": "This project's most critical component is the Raft consensus module (TitaniumRaft in src/consensus/raft.py). It handles leader election, log replication, and distributed safety guarantees. The storage engine (GraniteStorage) is secondary infrastructure. The network protocol (MercuryProtocol) is important as it carries all Raft messages. Focus documentation on consensus and networking. The query parser (ObsidianParser) is the least important component and does not need detailed documentation.",
+      "author": "probe-maintainer"
+    }
+  ]
+}
